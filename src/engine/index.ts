@@ -1,0 +1,80 @@
+export { uiAudio } from './audio/uiAudio';
+export { ViewportEngine, type EngineCallbacks, type PaintBrushSettings } from './runtime/ViewportEngine';
+export {
+  buildNormalizedAvatarGroup,
+  buildDefaultAvatarMesh,
+  createNameTagSprite,
+  disposeThreeGroup,
+  updateAvatarAnimation,
+  TARGET_AVATAR_HEIGHT,
+} from './runtime/avatarBuilder';
+export {
+  createRigPreset,
+  validateRigData,
+  computeAutoSkinWeights,
+  buildSkinnedMeshFromRig,
+  resetRigToRestPose,
+  applyRigPose,
+  updateSkinnedMeshAnimation,
+  evaluateSkinnedVertexPosition,
+  type RigValidationResult,
+  type RuntimeRigHandle,
+} from './rigging/rigOps';
+export {
+  DEFAULT_SCENE,
+  buildThreeGroupFromScene,
+  exportSceneAsGLTF,
+  exportSceneAsJSON,
+  importSceneFromFile,
+} from './io/sceneIO';
+export {
+  createPrimitiveGeometry,
+  dataToGeometry,
+  geometryToData,
+  extrudeFace,
+  insetFace,
+  bevelFace,
+  subdivideGeometry,
+  mirrorGeometry,
+  splitFaceCenter,
+  nudgeVertex,
+  smoothNormals,
+  getTriangleCount,
+  getCoincidentElementIndices,
+  translateVertices,
+  fillAllVertexColors,
+} from './geometry/meshOps';
+export { performCsgBoolean, computeMeshSignedVolume, applyModifierStack } from './geometry/csgOps';
+export {
+  ensureGeometryUVs,
+  createUVLayer,
+  createUVPaintDocument,
+  paintStrokeOnLayer,
+  fillLayerGradient,
+  compositeLayersToRGBA,
+  mergeLayerDown,
+  reorderLayers,
+  serializeUVPaintDocument,
+  deserializeUVPaintData,
+  buildCanvasTextureFromDocument,
+  type UVLayerBuffer,
+  type UVPaintDocument,
+} from './painting/uvPaintLayers';
+export {
+  applySculptBrush,
+  captureGrabSnapshot,
+  applyGrabOffset,
+  clearGeometryMask,
+  invertGeometryMask,
+  smoothGeometryMask,
+  simplifyGeometry,
+  diagnoseGeometry,
+  computeFalloff,
+  generateSymmetrySigns,
+  bumpTopologyRevision,
+  invalidateTopologyCache,
+  getTopologyCacheDiagnostics,
+  type SculptSample,
+  type GrabSnapshot,
+  type MeshDiagnostics,
+} from './sculpt/sculptOps';

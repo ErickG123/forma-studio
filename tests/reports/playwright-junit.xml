@@ -1,0 +1,22 @@
+<testsuites id="" name="" tests="5" failures="0" skipped="0" errors="0" time="132.399403">
+<testsuite name="01-main-menu-and-settings.spec.ts" timestamp="2026-12-22T23:11:08.905Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.72" errors="0">
+<testcase name="QA11-03 &amp; QA11-06: Menu principal 3D, submenu Jogar, navegação por teclado, configurações persistentes e menu de pausa" classname="01-main-menu-and-settings.spec.ts" time="6.72">
+</testcase>
+</testsuite>
+<testsuite name="02-editor-sculpt-paint.spec.ts" timestamp="2026-12-22T23:11:08.905Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.546" errors="0">
+<testcase name="QA11-04, QA11-05 &amp; QA11-06: Editor 3D real — primitivas, subdivisão, escultura por mouse, pintura PBR, undo/redo e salvamento" classname="02-editor-sculpt-paint.spec.ts" time="8.546">
+</testcase>
+</testsuite>
+<testsuite name="03-multiplayer-and-competition.spec.ts" timestamp="2026-12-22T23:11:08.905Z" hostname="chromium" tests="1" failures="0" skipped="0" time="20.126" errors="0">
+<testcase name="QA11-07, QA11-08 &amp; QA11-09: Multiplayer multi-contexto (2 navegadores), Lobby de Preparação, Show de Talentos e Top 3" classname="03-multiplayer-and-competition.spec.ts" time="20.126">
+</testcase>
+</testsuite>
+<testsuite name="04-four-player-competition.spec.ts" timestamp="2026-12-22T23:11:08.905Z" hostname="chromium" tests="1" failures="0" skipped="0" time="86.283" errors="0">
+<testcase name="PLAY-RELEASE-05: Competição E2E real com 4 BrowserContexts, matriz exata (4.67, 4.33, 3.67, 3.00) e Top 3" classname="04-four-player-competition.spec.ts" time="86.283">
+</testcase>
+</testsuite>
+<testsuite name="05-advanced-rig-csg-uv.spec.ts" timestamp="2026-12-22T23:11:08.905Z" hostname="chromium" tests="1" failures="0" skipped="0" time="8.133" errors="0">
+<testcase name="PLAY-RELEASE-01..04: Rigging/Animação, CSG Booleana Real e Pintura UV com Camadas pela UI" classname="05-advanced-rig-csg-uv.spec.ts" time="8.133">
+</testcase>
+</testsuite>
+</testsuites>

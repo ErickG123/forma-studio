@@ -1,0 +1,48 @@
+{
+  "name": "forma-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Jogo web social de modelagem 3D, salas multiplayer e competições criativas",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.mjs",
+    "dev:full": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test:server": "node --test tests/server.test.mjs tests/server/storage-v2.test.mjs",
+    "test:engine": "node --test tests/engine/editor-and-painting.test.mjs tests/engine/rigging.test.mjs tests/engine/csg.test.mjs tests/engine/uv-layers.test.mjs",
+    "test:sculpting": "node --test tests/sculpt.test.mjs tests/sculpting/sculpt-full.test.mjs tests/sculpting/topology-cache.test.mjs",
+    "test:security": "node --test tests/security/security-and-integrity.test.mjs",
+    "test:playability": "node --test tests/playability/four-player-competition.test.mjs",
+    "test:performance": "node --test tests/performance/sculpt-benchmark.test.mjs",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:ui": "playwright test --ui",
+    "migrate:pg": "node scripts/migrate-json-to-pg.mjs",
+    "test": "node --test tests/server.test.mjs tests/server/storage-v2.test.mjs tests/sculpt.test.mjs tests/engine/editor-and-painting.test.mjs tests/engine/rigging.test.mjs tests/engine/csg.test.mjs tests/engine/uv-layers.test.mjs tests/sculpting/sculpt-full.test.mjs tests/sculpting/topology-cache.test.mjs tests/security/security-and-integrity.test.mjs tests/playability/four-player-competition.test.mjs",
+    "test:all": "npm run typecheck && npm run build && npm test && npm run test:performance && npm run test:e2e"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "pg": "^8.23.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.176.0",
+    "ws": "^8.18.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.176.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
